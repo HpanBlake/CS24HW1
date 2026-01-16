@@ -110,14 +110,13 @@ void IntList::push_back(int value) {
 }
 
 // return count of values
-int IntList::count() const {Node* newNode = new Node();
+int IntList::count() const {
     int cnt = 0;
     for (Node* curr = head; curr != nullptr; curr = curr->next) {
         cnt++;
     }
     return cnt;
 }
-
 
 //Assignment operator should copy the list from the source
 //to this list, deleting/replacing any existing nodes
